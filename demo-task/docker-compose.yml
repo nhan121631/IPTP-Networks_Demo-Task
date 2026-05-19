@@ -5,7 +5,6 @@ services:
       POSTGRES_DB: library
       POSTGRES_USER: library
       POSTGRES_PASSWORD: library
-      PGTZ: "Asia/Ho_Chi_Minh"  # Thêm dòng này để ép Postgres trong container dùng múi giờ chuẩn quốc tế
     ports:
       - "5432:5432"
     volumes:
