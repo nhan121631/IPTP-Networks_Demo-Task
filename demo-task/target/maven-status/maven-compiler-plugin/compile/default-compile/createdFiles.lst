@@ -1,0 +1,17 @@
+com\example\demo\DemoApplication.class
+com\example\demo\infrastructure\persistence\AuthorMapper.class
+com\example\demo\domain\Book.class
+com\example\demo\infrastructure\persistence\BookMapperImpl.class
+com\example\demo\infrastructure\persistence\BookEntity.class
+com\example\demo\infrastructure\persistence\AuthorRepositoryImpl.class
+com\example\demo\web\AuthorController.class
+com\example\demo\domain\Author.class
+com\example\demo\domain\AuthorRepository.class
+com\example\demo\infrastructure\persistence\AuthorJpaRepository.class
+com\example\demo\infrastructure\persistence\AuthorMapperImpl.class
+com\example\demo\web\BookController.class
+com\example\demo\infrastructure\persistence\BookRepositoryImpl.class
+com\example\demo\infrastructure\persistence\AuthorEntity.class
+com\example\demo\infrastructure\persistence\BookJpaRepository.class
+com\example\demo\domain\BookRepository.class
+com\example\demo\infrastructure\persistence\BookMapper.class

@@ -1,0 +1,5 @@
+com\example\demo\AuthorTest.class
+com\example\demo\DemoApplicationTests.class
+com\example\demo\BookTest.class
+com\example\demo\repository\BookRepositoryTaskTest.class
+com\example\demo\repository\BookRepositoryTest.class

@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: library-task
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/library
+    username: library
+    password: library
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+  liquibase:
+    change-log: classpath:config/liquibase/master.yaml

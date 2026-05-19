@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - includeAll:
+      path: config/liquibase/changelog/
+      relativeToChangelogFile: false
+  - include:
+      file: config/liquibase/test-changelog/0001-test-data.sql
+      relativeToChangelogFile: false
